@@ -1,0 +1,54 @@
+
+.continer{
+    display: flex;
+    justify-items: center;
+    justify-content: space-between;
+    justify-content: space-around;
+    border-radius: 20px;
+   color: black;
+   margin-top: 120px;
+   
+}
+.icon{
+    margin-top: 80px;
+    width: 250px;
+    height: 200px;
+}
+.child{
+     display: flex;
+      justify-items: center;
+      justify-content: center;
+      padding: auto;
+    width: 170px;
+    height: 200px;
+    background-color: rgb(68, 58, 77);
+       border-radius: 20px;
+    box-shadow: black 1px 4px 9px 3px;
+    color: white;
+    transition: transform 0.5s ease;
+}
+.child:hover{
+        transform: scale(1.05);
+}
+.product{
+    display: flexbox;
+    justify-items: center;
+   
+    background-color: rgb(68, 58, 77);
+    border-radius: 20px;
+    box-shadow: black 1px 4px 9px 3px;
+    color: white;
+    width: 290px;
+    height: 150px;
+    transition: transform 0.5s ease;
+    
+}
+.product:hover{
+        transform: scale(1.05);
+
+}
+.child li{
+    list-style: none;
+    margin-top: 20px;
+
+}
